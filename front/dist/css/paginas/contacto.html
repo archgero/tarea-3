@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Formulario</title>
+</head>
+<body>
+
+<section>
+  <div class="header">
+    <div class="contenedor-logo">
+      <img class="logo" src="https://logoteca.uy/wp-content/uploads/sites/3/2024/09/Logo-UTE.svg" alt="logo">
+    </div>
+    <div class="opcion1">
+      <p>
+        <a href="../../../index.html">INDEX</a>
+        <a href="contacto.html">CONTACTO</a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="formulario">
+  <h1>FORMULARIO</h1>
+  <form>
+    <input type="text"  placeholder="Nombre" />
+    <input type="email" placeholder="Correo" />
+    <input type="tel"   placeholder="Teléfono" />
+    <button type="submit">Enviar</button>
+  </form>
+</div>
+
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+
+  /* HEADER */
+  .header {
+    display: flex;
+    width: 100%;
+    background-color: rgb(157, 181, 233);
+    align-items: center;
+  }
+
+  .logo {
+    height: 80px;
+    width: auto;
+    margin: 8px 12px;
+  }
+
+  .opcion1 {
+    margin-left: auto;
+    padding-right: 24px;
+    font-size: 24px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }
+
+  .opcion1 a {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 0 8px;
+  }
+
+  .opcion1 a:hover {
+    opacity: 0.7;
+  }
+
+  /* FORMULARIO */
+  .formulario {
+    max-width: 400px;
+    margin: 48px auto;
+    padding: 32px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+  }
+
+  .formulario h1 {
+    margin: 0 0 24px;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Arial, sans-serif;
+  }
+
+  .formulario input {
+    display: block;
+    width: 100%;
+    margin-bottom: 14px;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #f7f7f7;
+    outline: none;
+  }
+
+  .formulario input:focus {
+    border-color: rgb(100, 140, 210);
+    box-shadow: 0 0 0 3px rgba(100, 140, 210, 0.2);
+    background: #fff;
+  }
+
+  .formulario button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    background: rgb(157, 181, 233);
+    color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .formulario button:hover {
+    background: rgb(130, 158, 215);
+  }
+</style>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+.logo {
+    justify-content: left;
+    width: 89%;
+    height: 90px;
+    margin-top: 5px;
+    margin-left: 17px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+.opcion1 {
+    width: 87.75%;
+    margin-top: 5px;
+    display: flex;
+    margin-right: 9px;
+    transform: translateX(90px);
+    
+    font-size: 30px;
+    justify-content: right;
+
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.opcion1 a {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 0 6px;
+}
+
+.opcion1 a:hover {
+    opacity: 0.9;
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    background-color: rgb(157, 181, 233);
+   
+}
+
+
+
+.img_plan {
+    margin-top: 2px;
+    width: 500px;
+    height: 700px;
+    margin-left: 400px;
+    
+}
+
+.plantexto {
+    margin-top: -450px;
+    width: 500px;
+    height: auto;
+    margin-left: 1060px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+}
+
+.img_menu {
+    width: 1915px;
+    height: 700px;
+    margin-left: -9px;
+    
+    
+}
+
+.butonplan {
+    background-color: skyblue;
+    border-radius: 10px;
+    margin-left: 1100px;
+    margin-top: -340px;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.botonns {
+    background-color: #9EEDC8; /* greenish */
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: -271px;
+    
+}
+
+.botoncolor {
+    background-color: #0466a6; /* dark blue */
+    color: #fff;
+    border: black 1px solid;
+    padding: 12px 28px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.imagencable1 {
+    width: 400px;
+    height: 400px;
+    margin-left: 100px;
+    margin-top: 0px;
+    transform: translateY(450px);
+}
+
+.imagencable2 {
+    width: 400px;
+    height: 400px;
+    margin-left: 240px;
+    margin-top: 0px;
+    transform: translateY(450px);
+}
+
+.imagencable3 {
+    width: 400px;
+    height: 400px;
+    margin-left: 300px;
+    margin-top: 0px;
+    transform: translateY(450px);
+}
+
+.textocable1 {
+    transform: translateY(370px);
+    margin-left: 205px;
+    font-size: 25px;
+}
+
+.textocable2 {
+    transform: translateY(320px);
+    margin-left: 795px;
+    font-size: 25px;
+}
+
+.textocable3 {
+    transform: translateY(270px);
+    margin-left: 1525px;
+    font-size: 25px;
+}
+
